@@ -26,3 +26,21 @@ How to test Controller?
         }); 
       });
     });
+
+
+Note: 
+1) In controller function declaration should either be
+var vm =this;
+vm.sum = function(){
+}
+
+or 
+
+$scope.sum = function(){
+}
+ for jasmine testing.
+
+It cannot be normal javascript function 
+function sum(){
+}
+
