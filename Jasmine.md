@@ -1,13 +1,14 @@
 ## **Jasmine Matchers**
 
 * **toEqual** checks for equality, not necessarily the same object. 
-```jsVar a=10; 
+```js
+var a=10; 
 expect(a).toEqual(10)
 ```
 
 * **toBe** checks if two objects are the same. 
 ```js
-Var a=10,b=10; 
+var a=10,b=10; 
 expect(a).toBe(b)
 ```
 * toBeTruthy checks if a value is truthy (not just true ).
