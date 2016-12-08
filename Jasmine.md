@@ -1,4 +1,4 @@
-## **Jasmine Matchers**
+### **Jasmine Matchers**
 
 * **toEqual** checks for equality, not necessarily the same object. 
 ```js
