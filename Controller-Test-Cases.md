@@ -1,4 +1,4 @@
-How to test Controller?
+### How to test Controller?
 
     /* Controller Code */
     angular.module('calculatorApp', []).controller('CalculatorController', function CalculatorController($scope) {
@@ -42,7 +42,8 @@ $scope.sum = function(){
 ```
  for jasmine testing.
 
-It cannot be normal javascript function 
+It cannot be normal javascript function
+```js 
 function sum(){
 }
-
+```
