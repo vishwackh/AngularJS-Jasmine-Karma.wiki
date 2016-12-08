@@ -1,0 +1,1 @@
+Common Methods used in Angular mock:
