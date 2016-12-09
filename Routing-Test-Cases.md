@@ -1,7 +1,7 @@
 ### How to test Routing?
 
           /* Router */
-``js
+
        app.config(function($stateProvider, $urlRouterProvider, JS_REQUIRES) {
         // Default Route when Page not defined in setup
         $urlRouterProvider.otherwise('login');
@@ -13,7 +13,7 @@
             controller: 'loginCtrl',
             controllerAs: 'login',
         });
-``
+
        /* Test Case */
 
       describe('App UI Routing', function() {
