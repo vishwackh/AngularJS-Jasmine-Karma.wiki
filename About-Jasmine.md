@@ -16,9 +16,9 @@ expect(a).toBe(b)
 * toContain checks if a value is inside another.
 `  Var a= “Hello World”; `
   `expect(a).toContain(“World”)`
-* toBeDefined checks if a value is defined. 
-* toBeUndefined checks if a value is undefined. 
-* toBeNull checks if a value is null. 
-* toBeCloseTo checks decimal proximity.
+* toBeDefined() checks if a value is defined. 
+* toBeUndefined() checks if a value is undefined. 
+* toBeNull() checks if a value is null. 
+* toBeCloseTo() checks decimal proximity.
 
 https://github.com/JamieMason/Jasmine-Matchers
