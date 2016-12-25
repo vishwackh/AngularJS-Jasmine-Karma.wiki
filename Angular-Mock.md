@@ -5,3 +5,10 @@ Common Methods used in Angular mock: <br/>
 - **angular.mock.dump**<br/>
 
 ## **angular.mock.module**
+```js
+beforeEach(function(){
+   angular.mock.module(function($provide) {
+	$provide.value('discountPercentage', 0.10);
+    });
+});
+```
