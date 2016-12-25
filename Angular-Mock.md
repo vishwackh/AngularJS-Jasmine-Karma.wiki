@@ -3,3 +3,5 @@ Common Methods used in Angular mock: <br/>
 - **angular.mock.module**<br/>
 - **angular.mock.value**<br/>
 - **angular.mock.dump**<br/>
+
+## **angular.mock.module**
