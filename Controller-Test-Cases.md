@@ -1,5 +1,5 @@
 ### How to test Controller?
-
+```js
     /* Controller Code */
     angular.module('calculatorApp', []).controller('CalculatorController', function CalculatorController($scope) {
       $scope.sum = function() {
@@ -27,7 +27,7 @@
       });
     });
 
-
+```
 Note: 
 1) In controller function declaration should either be
 ```js
