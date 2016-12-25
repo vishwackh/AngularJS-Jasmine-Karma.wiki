@@ -11,7 +11,7 @@ Jasmine is an open source behavior-driven development framework for testing Java
 A good practice to avoid code duplication on our specs is to include a setup code setting some local variables to be re-used.
 > use beforeEach and afterEach to do changes before and after each spec
 
-Jasmine offers four handlers to add our setup and teardown code: beforeEach, afterEach executed for each spec and beforeAll, afterAll executed once per suite.
+Jasmine offers four handlers to add our setup and teardown code: **beforeEach**, **afterEach** executed for each spec and **beforeAll**, **afterAll** executed once per suite.
 
 ```js
 // single line
