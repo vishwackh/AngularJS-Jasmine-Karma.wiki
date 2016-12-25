@@ -59,10 +59,10 @@ describe('Test the angular mock dump',function(){
 
 
 Result:
- '{
+ {
   "value1": "Akshay",
   "value2": "Vishwanath"
- }'
+ }
 
 'It prettifies the code'
 ```
