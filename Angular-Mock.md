@@ -64,20 +64,5 @@ Result:
   "value2": "Vishwanath"
  }
 
-`
-***
-It prettifies the code`
+`It prettifies the code`
 ```
-***
-
-***
-
-***
-
-***
-
-***
-
-***
-
-***
