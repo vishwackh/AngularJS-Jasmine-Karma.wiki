@@ -75,9 +75,9 @@ expect(a).toEqual(10)
 var a=10,b=10; 
 expect(a).toBe(b)
 ```
-* toBeTruthy checks if a value is truthy (not just true ).
-* toBeFalsy checks if a value is falsy (not just false ). 
-* toContain checks if a value is inside another.
+* toBeTruthy checks if a value is true (else returns false ).
+* toBeFalsy checks if a value is false (else returns false ). 
+* toContain checks if a value is inside another(checks for the **substring** in a **String**).
 `  Var a= “Hello World”; `
   `expect(a).toContain(“World”)`
 * toBeDefined() checks if a value is defined. 
