@@ -78,7 +78,7 @@ expect(a).toBe(b)
 * toBeTruthy checks if a value is true (else returns false ).
 * toBeFalsy checks if a value is false (else returns false ). 
 * toContain checks if a value is inside another(checks for the **substring** in a **String**).
-  `Var a= “Hello World”; `
+          `Var a= “Hello World”; `
   'expect(a).toContain(“World”)`
 * toBeDefined() checks if a value is defined. 
 * toBeUndefined() checks if a value is undefined. 
