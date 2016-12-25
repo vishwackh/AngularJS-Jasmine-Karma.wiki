@@ -1,2 +1,2 @@
-##Testing Directives
+## **Testing Directives**
 Directives in angular are responsible for encapsulating complex functionality within custom HTML tags, attributes, classes or comments. Unit tests are very important for directives because the components you create with directives may be used throughout your application and in many different contexts.
