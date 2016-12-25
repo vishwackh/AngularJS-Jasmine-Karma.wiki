@@ -1,1 +1,8 @@
 Welcome to the AngularJS-Jasmine-Karma wiki!
+
+<p align="center">
+  <a href="http://gulpjs.com">
+    <img  src="https://www.agvision.ro/wp-content/uploads/2016/04/angular-2-testing-750x247.jpg">
+  </a>
+  <p align="center">**AngularJS-Jasmine-Karma**</p>
+</p>
