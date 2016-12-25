@@ -43,3 +43,26 @@ describe('Test the angular mock module',function(){
     }));
 });
 ```
+
+## **angular.mock.dump**
+```js
+describe('Test the angular mock dump',function(){
+   it('testing the dump of $scope variable',function(){
+        var $scope = {};
+    $scope.value1 = 'Akshay';
+    $scope.value2 = 'Vishwanath';
+
+    var prettier = angular.mock.dump($scope);
+    console.log(prettier);
+    });
+});
+
+
+Result:
+ '{
+  "value1": "Akshay",
+  "value2": "Vishwanath"
+ }'
+
+'It prettifies the code'
+```
