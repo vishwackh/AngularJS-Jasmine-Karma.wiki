@@ -16,10 +16,10 @@ myApp.value('name', 'example');
 
 describe('Test the angular mock module',function(){
    beforeEach(function(){
-       beforeEach(angular.mock.module('myApp'));
+       angular.mock.module('myApp');
    });
 
-   it('Test the angular mock inject',inject(function(customerService){
+   it('Test the angular mock inject',inject(function(){
           angular.mock.inject(function ($injector) {
             var greet = $injector.get('greet');
             expect(greet()).toBe('Hi example!');
