@@ -21,7 +21,7 @@ Jasmine is a behavior-driven development framework for testing JavaScript code t
  ```
 
 ## **Generating the config file after above mentioned commands:**
-'''js
+```js
    karma init <optional-karma conf file name>
    or 
    karma init
@@ -39,7 +39,7 @@ Jasmine is a behavior-driven development framework for testing JavaScript code t
    Press tab to list possible options. Enter empty string to move to the next question.
    > Chrome
    > Firefox
-   >PhantomJS
+   > PhantomJS
    >
 
    What is the location of your source and test files?
@@ -61,4 +61,4 @@ Jasmine is a behavior-driven development framework for testing JavaScript code t
    > yes
 
 
-'''
+```
