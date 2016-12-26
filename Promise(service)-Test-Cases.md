@@ -36,7 +36,7 @@ The purpose of the deferred object is to expose the associated Promise instance 
 ## **Methods:**
 - <b>resolve(value)</b> – resolves the derived promise with the value. If the value is a rejection constructed via  
                           $q.reject, the promise will be rejected instead.
-- <b>reject(reason)</b> – rejects the derived promise with the reason. This is equivalent to resolving it with a rejection 
+- **reject(reason)** – rejects the derived promise with the reason. This is equivalent to resolving it with a rejection 
                           constructed via $q.reject.
 - <b>notify(value)</b> -  provides updates on the status of the promise's execution. This may be called multiple times 
                           before the promise is either resolved or rejected.
