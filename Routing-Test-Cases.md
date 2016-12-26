@@ -1,6 +1,5 @@
 ### How to test Routing?
 
-          /* Router */
 ```js
        app.config(function($stateProvider, $urlRouterProvider, JS_REQUIRES) {
         // Default Route when Page not defined in setup
