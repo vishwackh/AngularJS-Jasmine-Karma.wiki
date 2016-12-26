@@ -7,7 +7,7 @@ app.filter('myUpper', function() {
   };
 });
 
-escribe('Testing myUpper Filter', function(){
+describe('Testing myUpper Filter', function(){
   var myUpperFilter, $filter;
   
   beforeEach(function(){
