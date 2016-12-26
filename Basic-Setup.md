@@ -63,9 +63,16 @@ Jasmine is a behavior-driven development framework for testing JavaScript code t
 
 ```
 
-## **Installing required plugin to launch the browsers**
+## **Installing required plugin to lahunch the browsers**
 ```js
    npm install karma-chrome-launcher --save-dev (required to launch Chrome).
    npm install karma-firefox-launcher --save-dev (required to launch Firefox).
    npm install karma-phantomjs-launcher --save-dev (required to launch PhantomJS).
+```
+
+
+## **Setting up  <b>basePath</b> in the karma.conf.js: **
+```js
+  basePath: ''    (If the karma.conf.js is in the ****rootPath)
+  basePath: '../' (If the karma.conf.js is inside the ****test folder of the ****rootPath)
 ```
