@@ -46,7 +46,7 @@ The purpose of the deferred object is to expose the associated Promise instance 
 project you will find yourself dealing with a lot of callback functions and/or asynchronous calls to retrieve data from the back-end. To keep things smooth promises come to our rescue.
 
 # Promise Introduction:
-## 1 Create deferred object:
+## 1. Create deferred object:
 
 The deferred object controls the state of the promise. We can trigger three resolutions: resolve, reject and notify. In the following steps we will see how it relates to the promise setup.
 This is how you create a deferred object:
@@ -55,7 +55,7 @@ This is how you create a deferred object:
 var deferred = $q.defer();
 ```
 
-## 2 Setup promise
+## 2. Setup promise
 In order to use the deferred object we need to setup the promise handlers before. This will be the code executed for each resolution. The scenarios are: success, failure and progress notification. The promise object is a property of the deferred object.
 
 ```js
@@ -71,7 +71,7 @@ promise.then(fnSuccess, fnFailure, fnNotification)
   .catch(fnFailure) //optional
   .finally(fnAlways) //optional
 ```
-## 3 Defer resolution
+## 3. Defer resolution
 Once we have created the deferred object and setup the promise, we can execute our asynchronous processing and trigger the promise with the final resolution.
 
 ```js
@@ -90,4 +90,73 @@ app.factory("Movies", function($http, $q) {
     }
   }
 })
+```
+
+## Testing a promise:
+The promise of a service is tested by the knowledge of the above mentioned concepts:
+
+```js
+var apps = angular.module('myApp',[]);
+apps.factory('LanguagesServicePromise', ['$http', '$q', function($http, $q){
+  var lng = {};
+  lng.get = function() {
+    var deferred = $q.defer();
+    $http.get('languages.json')
+    .then(function(response){
+       var languages = response.data.map(function(item){
+         console.log('aaaaaaaaa',item.name);
+         return item.name;
+       });
+       deferred.resolve(languages);
+    })
+    .catch(function(response){
+      deferred.reject(response);
+    });
+    return deferred.promise;
+  };
+
+  return lng;
+}]);
+
+describe('Testing Languages Service - Promise', function(){
+  var LanguagesServicePromise,
+    $httpBackend,
+    jsonResponse = [{'name':'en'}, {'name':'es'}, {'name':'fr'}];
+
+  beforeEach(function(){
+    module('myApp');
+    inject(function($injector){
+      LanguagesServicePromise = $injector.get('LanguagesServicePromise');
+      // set up the mock http service
+      $httpBackend = $injector.get('$httpBackend');
+
+
+    });
+  });
+
+  it('should return available languages', function() {
+
+    // backend definition response common for all tests
+    $httpBackend.expectGET('languages.json')
+      .respond( jsonResponse );
+
+    // service returns a promise
+    var promise = LanguagesServicePromise.get();
+    // use promise as usual
+    promise.then(function(languages){
+      // same tests as before
+      console.log('languages');
+      console.log(languages);
+      expect(languages).toContain('en');
+      expect(languages).toContain('es');
+      expect(languages).toContain('fr');
+      expect(languages.length).toEqual(3);
+      // Spec waits till done is called or Timeout kicks in
+      
+    });
+    // flushes pending requests
+   $httpBackend.flush();
+ });
+});
+
 ```
