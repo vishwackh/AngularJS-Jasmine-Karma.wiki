@@ -5,9 +5,9 @@ Karma is a direct product of the AngularJS team from struggling to test their ow
 Aside from the initial setup and configuration your typical interaction with Karma will be to run **karma start** in a terminal window.
 
 ```js
-<p align="center">
+'<p align="center">'
 $karma start (to view the testCases with their respective browsers)
-</p>
+'</p>'
 ```
 
 ## **Why Jasmine?**
