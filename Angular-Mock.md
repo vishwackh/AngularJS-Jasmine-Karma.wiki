@@ -105,7 +105,4 @@ describe("Testing spies", function () {
 
 });
 ```
-
-```html
-Edit the above code <a href="https://jsfiddle.net/joewilson/cvo1nps5/?utm_source=website&utm_medium=embed&utm_campaign=cvo1nps5"><h3>here</h3<</a>
-```
+- Edit the above code <a href="https://jsfiddle.net/joewilson/cvo1nps5/?utm_source=website&utm_medium=embed&utm_campaign=cvo1nps5"><h3>here</h3<</a>
