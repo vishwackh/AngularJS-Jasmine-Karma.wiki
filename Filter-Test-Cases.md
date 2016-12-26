@@ -11,7 +11,7 @@ describe('Testing myUpper Filter', function(){
   var myUpperFilter, $filter;
   
   beforeEach(function(){
-    module('plunker');
+    module('appModule');
     inject(function($injector){
       // append Filter to the filter name
       myUpperFilter = $injector.get('myUpperFilter');
