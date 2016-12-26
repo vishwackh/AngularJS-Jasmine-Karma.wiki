@@ -73,6 +73,6 @@ Jasmine is a behavior-driven development framework for testing JavaScript code t
 
 ## **Setting up  <b>basePath</b> in the karma.conf.js: **
 ```js
-  basePath: ''    (If the karma.conf.js is in the ****rootPath)
-  basePath: '../' (If the karma.conf.js is inside the ****test folder of the ****rootPath)
+  basePath: ''    (If the karma.conf.js is in the <b>rootPath</b>)
+  basePath: '../' (If the karma.conf.js is inside the <b>test</b> folder of the <b>rootPath</b>)
 ```
