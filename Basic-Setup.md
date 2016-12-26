@@ -14,8 +14,8 @@ Jasmine is a behavior-driven development framework for testing JavaScript code t
 
 ## **Commands to follow to setup karma and its required plugins:**
 ```js
-- **npm install gulp-karma --save-dev** (karma in gulp).
-- **npm install jasmine-core --save-dev** (jasmine framework).
-- **npm install karma-jasmine --save-dev** (karma with jasmine framework).
+   npm install gulp-karma --save-dev (karma in gulp).
+   npm install jasmine-core --save-dev (jasmine framework).
+   npm install karma-jasmine --save-dev (karma with jasmine framework).
 
  ```
