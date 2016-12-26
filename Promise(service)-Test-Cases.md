@@ -1,7 +1,7 @@
-## **Promise Concept: **
+## Promise Concept:
 Before going to Promise Test Case,let us go through some of the required concepts in order to test the Promise.
 
-## **$q concept: **
+## $q concept: 
 - A service that helps you run functions asynchronously, and use their return values (or exceptions) when they are done      
   processing.
 - $q constructor which takes a **resolver** function as the first argument. 
