@@ -71,7 +71,7 @@ Result:
 ## **Spy(Spies)**:
 Jasmine uses spies to mock asynchronous and synchronous function calls.  As with most mocking frameworks, you can set the externally observed behavior of the code you are mocking. 
 
-```html
+```js
 // Code under test
 var MyApp = function () {
     var flag = false;
@@ -104,4 +104,8 @@ describe("Testing spies", function () {
     });
 
 });
+```
+
+```html
+Edit the above code <a href="https://jsfiddle.net/joewilson/cvo1nps5/?utm_source=website&utm_medium=embed&utm_campaign=cvo1nps5"><h3>here</h3<</a>
 ```
