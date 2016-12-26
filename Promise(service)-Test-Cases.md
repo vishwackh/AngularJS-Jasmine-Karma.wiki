@@ -34,14 +34,58 @@ A new instance of deferred is constructed by calling **$q.defer()**.
 The purpose of the deferred object is to expose the associated Promise instance as well as APIs that can be used for signaling the successful or unsuccessful completion, as well as the status of the task.
 
 ## **Methods:**
-- <b>resolve(value)</b> – resolves the derived promise with the value. If the value is a rejection constructed via  
+- **resolve(value)** – resolves the derived promise with the value. If the value is a rejection constructed via  
                           $q.reject, the promise will be rejected instead.
 - **reject(reason)** – rejects the derived promise with the reason. This is equivalent to resolving it with a rejection 
                           constructed via $q.reject.
-- <b>notify(value)</b> -  provides updates on the status of the promise's execution. This may be called multiple times 
+- **notify(value)** -  provides updates on the status of the promise's execution. This may be called multiple times 
                           before the promise is either resolved or rejected.
 
 ## Angular Promise: 
 
 project you will find yourself dealing with a lot of callback functions and/or asynchronous calls to retrieve data from the back-end. To keep things smooth promises come to our rescue.
 
+# Promise Introduction:
+## 1 Create deferred object:
+
+The deferred object controls the state of the promise. We can trigger three resolutions: resolve, reject and notify. In the following steps we will see how it relates to the promise setup.
+This is how you create a deferred object:
+
+```js
+var deferred = $q.defer();
+```
+
+## 2 Setup promise
+In order to use the deferred object we need to setup the promise handlers before. This will be the code executed for each resolution. The scenarios are: success, failure and progress notification. The promise object is a property of the deferred object.
+
+```js
+var promise = deferred.promise;
+
+//basic version
+promise.then(fnSuccess)
+  .catch(fnFailure) //optional
+  .finally(fnAlways) //optional
+
+//advanced version
+promise.then(fnSuccess, fnFailure, fnNotification)
+  .catch(fnFailure) //optional
+  .finally(fnAlways) //optional
+```
+## 3 Defer resolution
+Once we have created the deferred object and setup the promise, we can execute our asynchronous processing and trigger the promise with the final resolution.
+
+app.factory("Movies", function($http, $q) {
+  return {
+    get: function() {
+        var deferred = $q.defer();
+        $http.get('movies.json')
+        .then(function(response){
+           deferred.resolve(response.data);
+        })
+        .catch(function(error){
+          deferred.reject(error);
+        });
+        return deferred.promise;
+    }
+  }
+})
