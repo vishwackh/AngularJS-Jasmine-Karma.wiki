@@ -2,9 +2,10 @@ Common Methods used in Angular mock: <br/>
 - **angular.mock.inject**<br/>
 - **angular.mock.module**<br/>
 - **angular.mock.dump**<br/>
+- **Spies jasmine**<br/>
 
 ## **angular.mock.inject**
-```js
+```js 
 var myApp = angular.module('myApp', []);
 
 myApp.factory('greet', function (name) {
@@ -65,4 +66,42 @@ Result:
  }
 
 `It prettifies the code`
+```
+
+## **Spy(Spies)**:
+Jasmine uses spies to mock asynchronous and synchronous function calls.  As with most mocking frameworks, you can set the externally observed behavior of the code you are mocking. 
+
+```html
+// Code under test
+var MyApp = function () {
+    var flag = false;
+    
+    var setFlag = function () {
+        flag = true;
+    };
+
+    return {
+        flag: flag,
+        setFlag: setFlag
+    };
+};
+
+// Specs
+describe("Testing spies", function () {
+
+    it("Should skip over the function being spied on", function () {
+        // Arrange
+        var myApp = new MyApp();
+        spyOn(myApp, "setFlag");
+
+        // Act
+        // Should set flag to true, but it's spied on
+        myApp.setFlag(); 
+        
+        // Assert
+        // So the flag is still set to false
+        expect(myApp.flag).toEqual(false);
+    });
+
+});
 ```
