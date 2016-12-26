@@ -34,14 +34,14 @@ A new instance of deferred is constructed by calling **$q.defer()**.
 The purpose of the deferred object is to expose the associated Promise instance as well as APIs that can be used for signaling the successful or unsuccessful completion, as well as the status of the task.
 
 ## **Methods:**
-- resolve(value) – resolves the derived promise with the value. If the value is a rejection constructed via $q.reject, the  
+- <b>resolve(value)</b> – resolves the derived promise with the value. If the value is a rejection constructed via $q.reject, the  
                    promise will be rejected instead.
-- reject(reason) – rejects the derived promise with the reason. This is equivalent to resolving it with a rejection 
+- <b>reject(reason)</b> – rejects the derived promise with the reason. This is equivalent to resolving it with a rejection 
                    constructed via $q.reject.
-- notify(value) -  provides updates on the status of the promise's execution. This may be called multiple times before the 
+- <b>notify(value)</b> -  provides updates on the status of the promise's execution. This may be called multiple times before the 
                    promise is either resolved or rejected.
 
-## **Angular Promise: **
+## Angular Promise: 
 
 project you will find yourself dealing with a lot of callback functions and/or asynchronous calls to retrieve data from the back-end. To keep things smooth promises come to our rescue.
 
