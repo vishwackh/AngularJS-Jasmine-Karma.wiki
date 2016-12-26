@@ -6,7 +6,12 @@ app.filter('myUpper', function() {
     return input.toUpperCase();
   };
 });
+```
 
+Filters can be injected using their registered name on the angular DI engine, like myUpperFilter(input, [arguments]), or if we want to test many filters we can inject the $filter Provider once and instantiate each filter using their name, like $filter(‘myUpper’)(input, [arguments]).
+
+
+```js
 describe('Testing myUpper Filter', function(){
   var myUpperFilter, $filter;
   
