@@ -1,7 +1,7 @@
 ## Checking test cases of filtered Input:
 
 ```js
-app.filter('myUpperFilter', function() {
+app.filter('myUpper', function() {
   return function(input) {
     return input.toUpperCase();
   };
