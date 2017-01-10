@@ -1,6 +1,6 @@
 ```js
 var customMatchers = {
-  toBeGoofy: function(util, customEqualityTesters) {
+  toBeGoofy: function(util) {
     return {
 
       compare: function(actual, expected) {
