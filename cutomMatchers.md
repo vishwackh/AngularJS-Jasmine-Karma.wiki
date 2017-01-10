@@ -11,7 +11,7 @@ var customMatchers = {
 
         var result = {};
 
-        result.pass = util.equals(actual.hyuk, "gawrsh" + expected, customEqualityTesters);
+        result.pass = util.equals(actual.hyuk, "gawrsh" + expected);
 
         if (result.pass) {
           result.message = "Expected " + actual + " not to be quite so goofy";
